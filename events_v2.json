@@ -1,0 +1,1002 @@
+[
+  {
+    "event_id": "6eb832f1dc20",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133801_537553_3dee6d.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:01.537553"
+  },
+  {
+    "event_id": "3638902a72c4",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133802_682115_5c945e.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:02.682115"
+  },
+  {
+    "event_id": "ab4dfc10ea91",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133803_812300_bc0f93.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:03.812300"
+  },
+  {
+    "event_id": "3f616efb8852",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133804_936349_14f587.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:04.936349"
+  },
+  {
+    "event_id": "aa2779476f1f",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133806_058785_145b3b.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:06.058785"
+  },
+  {
+    "event_id": "f68cecda670a",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133807_207831_957750.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:07.207831"
+  },
+  {
+    "event_id": "7baf42d88a93",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133808_374382_4f8fff.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:08.374382"
+  },
+  {
+    "event_id": "3f28baaccad6",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133809_508776_5d55b0.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:09.508776"
+  },
+  {
+    "event_id": "ab4a54806cd4",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133810_646688_22a6c6.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:10.646688"
+  },
+  {
+    "event_id": "6eddd9f3226e",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133811_996188_571c3f.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:11.996188"
+  },
+  {
+    "event_id": "0c96f3346b82",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133813_140618_3d7054.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:13.140618"
+  },
+  {
+    "event_id": "08dff764eb3c",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133814_282085_3ce7f7.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:14.282085"
+  },
+  {
+    "event_id": "b89e5d59a593",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133815_406469_cef87a.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:15.406469"
+  },
+  {
+    "event_id": "b08f783fb731",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133816_598190_ac9316.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:16.598190"
+  },
+  {
+    "event_id": "f3b1940b4cb8",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133817_765921_80b5ab.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:17.765921"
+  },
+  {
+    "event_id": "46338076bc44",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133818_906525_24adad.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:18.906525"
+  },
+  {
+    "event_id": "012b3622f1fd",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133820_058423_f05cdf.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:20.058423"
+  },
+  {
+    "event_id": "f151efb02531",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133821_163214_818629.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:21.163214"
+  },
+  {
+    "event_id": "5d36452e1f10",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133822_303841_68a99c.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:22.303841"
+  },
+  {
+    "event_id": "ef3ce5d73a97",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133823_443963_c7a01f.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:23.443963"
+  },
+  {
+    "event_id": "eefd3fca6082",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133824_598301_42cb14.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:24.598301"
+  },
+  {
+    "event_id": "34530460b2fb",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133825_732010_f64ed4.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:25.732010"
+  },
+  {
+    "event_id": "9084dbc38b17",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133826_888811_94c946.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:26.888811"
+  },
+  {
+    "event_id": "b9fb4737e8bc",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133827_982374_920a01.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:27.982374"
+  },
+  {
+    "event_id": "4092f48afe47",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133829_103151_82304e.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:29.103151"
+  },
+  {
+    "event_id": "66da27ea8cf0",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133830_228330_814d54.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:30.228330"
+  },
+  {
+    "event_id": "c5acfa80191b",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133831_379719_53dbde.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:31.379719"
+  },
+  {
+    "event_id": "8cf27cde0178",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133832_487866_ed0e0b.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:32.487866"
+  },
+  {
+    "event_id": "073b90407d2f",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133834_104649_c83d40.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:34.104649"
+  },
+  {
+    "event_id": "61d7b5ba9753",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133835_338185_380c65.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:35.338185"
+  },
+  {
+    "event_id": "52e6674e529f",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133836_442357_8c2383.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:36.442357"
+  },
+  {
+    "event_id": "3b76d249fcd1",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133837_543389_6d218e.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:37.543389"
+  },
+  {
+    "event_id": "f820e02936a9",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133838_682029_67b77a.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:38.682029"
+  },
+  {
+    "event_id": "ce1e7bea04a7",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133839_842536_b78f30.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:39.842536"
+  },
+  {
+    "event_id": "8898f4b9e564",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133840_998148_f323de.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:40.998148"
+  },
+  {
+    "event_id": "b4b0057041ca",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133842_141909_7853d2.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:42.141909"
+  },
+  {
+    "event_id": "b5ddb3125a40",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133843_526080_060977.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:43.526080"
+  },
+  {
+    "event_id": "66fd149cce1e",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133845_139889_e1b15c.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:45.139889"
+  },
+  {
+    "event_id": "c7a13b738e37",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133846_300454_95f663.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:46.300454"
+  },
+  {
+    "event_id": "8e10190954d3",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133847_630829_6f3a9b.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:47.630829"
+  },
+  {
+    "event_id": "3ad936adad61",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133849_253798_22ed28.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:49.253798"
+  },
+  {
+    "event_id": "fa7aabc0a844",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133850_368784_4cab45.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:50.368784"
+  },
+  {
+    "event_id": "34cc44992b2c",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133851_771455_df27e4.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:51.771455"
+  },
+  {
+    "event_id": "0cbabd8c58d6",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133852_898276_724ea9.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:52.898276"
+  },
+  {
+    "event_id": "5dffb0d7d498",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133854_086861_81a568.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:54.086861"
+  },
+  {
+    "event_id": "20fe67390d80",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133855_400444_89b965.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:55.400444"
+  },
+  {
+    "event_id": "931c0c5df25b",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133857_065190_512b4b.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:57.065190"
+  },
+  {
+    "event_id": "dbb6f064ec77",
+    "time": "13:38",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133858_200144_d384a6.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:38:58.200144"
+  },
+  {
+    "event_id": "ed09c4282f24",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133901_537686_d679f0.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:01.537686"
+  },
+  {
+    "event_id": "1131e1fdd370",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133903_353647_973862.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:03.353647"
+  },
+  {
+    "event_id": "6dfdd9b7b332",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133904_513117_fc70eb.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:04.513117"
+  },
+  {
+    "event_id": "c7fc3a8fb500",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133905_895139_3006c0.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:05.895139"
+  },
+  {
+    "event_id": "d640c8db4c91",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133909_958672_bdcd40.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:09.958672"
+  },
+  {
+    "event_id": "95cd30a1dc1c",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133911_606211_7eb1e5.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:11.606211"
+  },
+  {
+    "event_id": "64a5a1a43bc4",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133912_748652_bef2d6.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:12.748652"
+  },
+  {
+    "event_id": "badbcb32793a",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133913_976465_15b451.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:13.976465"
+  },
+  {
+    "event_id": "44c7d4402165",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133915_392154_e44eff.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:15.392154"
+  },
+  {
+    "event_id": "19d8d41b2361",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133923_179613_285312.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:23.179613"
+  },
+  {
+    "event_id": "ae23800054d9",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133925_505646_34c982.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:25.505646"
+  },
+  {
+    "event_id": "ea3aeb278ded",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133927_222345_89a6d9.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:27.222345"
+  },
+  {
+    "event_id": "9e4acf740db9",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133928_492306_9c7a32.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:28.492306"
+  },
+  {
+    "event_id": "da40bd043a8c",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133929_844391_94adad.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:29.844391"
+  },
+  {
+    "event_id": "67a2c5fe9344",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133931_392365_cfad92.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:31.392365"
+  },
+  {
+    "event_id": "d4037db1ae04",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133932_639835_f2916e.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:32.639835"
+  },
+  {
+    "event_id": "899e0cd3ec52",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133933_762159_4c9628.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:33.762159"
+  },
+  {
+    "event_id": "9f6b4de1bd1f",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133934_887448_898e0e.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:34.887448"
+  },
+  {
+    "event_id": "5ba2724e7ec6",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133936_027958_bf827b.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:36.027958"
+  },
+  {
+    "event_id": "db61d180d20a",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133945_191894_410307.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:45.191894"
+  },
+  {
+    "event_id": "1fd78f373b85",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133946_845272_7782bf.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:46.845272"
+  },
+  {
+    "event_id": "0a68b58f6fcb",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133948_345414_e2fa01.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:48.345414"
+  },
+  {
+    "event_id": "3acc860aae45",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133949_731336_c3a75f.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:49.731336"
+  },
+  {
+    "event_id": "d1f099be8ef3",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133951_246677_476436.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:51.246677"
+  },
+  {
+    "event_id": "273736236ea9",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133952_455080_5603b6.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:52.455080"
+  },
+  {
+    "event_id": "cadd5bc835b9",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133953_941925_7723a2.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:53.941925"
+  },
+  {
+    "event_id": "f61ed019d098",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133955_248670_6fc5f2.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:55.248670"
+  },
+  {
+    "event_id": "ecaad6cc97eb",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133956_414851_3802a2.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:56.414851"
+  },
+  {
+    "event_id": "adb650fb9636",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133958_006831_dc5fd8.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:58.006831"
+  },
+  {
+    "event_id": "5b4709ddb696",
+    "time": "13:39",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_133959_684254_895b02.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:39:59.684254"
+  },
+  {
+    "event_id": "dd76391db899",
+    "time": "13:40",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_134001_298461_d9a31b.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:40:01.298461"
+  },
+  {
+    "event_id": "4d280c8d7a7b",
+    "time": "13:40",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_134002_830691_9f2d69.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:40:02.830691"
+  },
+  {
+    "event_id": "cb578673c056",
+    "time": "13:40",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_134004_182548_1c1e4a.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:40:04.182548"
+  },
+  {
+    "event_id": "97ae1415f458",
+    "time": "13:40",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_134005_790525_07fd14.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:40:05.790525"
+  },
+  {
+    "event_id": "dc1c711bbf1b",
+    "time": "13:40",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_134007_101001_a6b71d.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:40:07.101001"
+  },
+  {
+    "event_id": "be102a363332",
+    "time": "13:40",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_134008_725386_3eb689.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:40:08.725386"
+  },
+  {
+    "event_id": "a31c437208df",
+    "time": "13:40",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_134016_102218_55fa8a.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:40:16.102218"
+  },
+  {
+    "event_id": "7ecf2ae41c6b",
+    "time": "13:40",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_134030_032005_d09fac.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:40:30.032005"
+  },
+  {
+    "event_id": "27ff62296c2a",
+    "time": "13:40",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_134031_292803_4c0b55.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:40:31.292803"
+  },
+  {
+    "event_id": "69f930002748",
+    "time": "13:40",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_134032_728714_3db461.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:40:32.728714"
+  },
+  {
+    "event_id": "b25f09f9de56",
+    "time": "13:40",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_134034_353051_a240ee.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:40:34.353051"
+  },
+  {
+    "event_id": "9f0cd2422e89",
+    "time": "13:40",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_134043_034957_cc2399.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:40:43.034957"
+  },
+  {
+    "event_id": "9d3d2c84194e",
+    "time": "13:40",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_134044_285609_8cff06.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:40:44.285609"
+  },
+  {
+    "event_id": "9a72d9ef3fca",
+    "time": "13:40",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_134045_735823_070f26.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:40:45.735823"
+  },
+  {
+    "event_id": "69fc9700de4d",
+    "time": "13:40",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_134047_126696_49cc71.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:40:47.126696"
+  },
+  {
+    "event_id": "c36cbae44af2",
+    "time": "13:40",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_134048_497681_9bdf8d.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:40:48.497681"
+  },
+  {
+    "event_id": "d750f2dbd779",
+    "time": "13:40",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_134050_102505_b372f0.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:40:50.102505"
+  },
+  {
+    "event_id": "9cac274dcc0d",
+    "time": "13:40",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_134054_847318_32893f.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:40:54.847318"
+  },
+  {
+    "event_id": "4d58cd8d72a3",
+    "time": "13:40",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_134056_046627_323faf.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:40:56.046627"
+  },
+  {
+    "event_id": "2be9e770947d",
+    "time": "13:40",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_134058_995412_6673c0.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:40:58.995412"
+  },
+  {
+    "event_id": "6f8475c9fcd6",
+    "time": "13:41",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_134100_377336_3df6ff.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:41:00.377336"
+  },
+  {
+    "event_id": "1e18fb1da1d6",
+    "time": "13:41",
+    "sound_type": "UNKNOWN",
+    "confidence": 1.0,
+    "emergency": false,
+    "image": "20260716_134114_128124_e925ab.jpg",
+    "loiter_confirmed": true,
+    "timestamp": "2026-07-16T13:41:14.128124"
+  }
+]
