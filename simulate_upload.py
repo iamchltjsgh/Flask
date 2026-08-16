@@ -16,6 +16,11 @@ Echo Vision - ESP32 임시 대체 업로드 스크립트
 
      # 서버 주소가 localhost가 아니면 --url로 지정
      python3 simulate_upload.py --file test.jpg --sound_type IMPACT --url http://192.168.0.15:5000
+
+     # IMPACT/EMERGENCY + 오디오 첨부 (AI 상황 분석 파이프라인 트리거용)
+     # -> API 키가 없으면 서버가 목업 모드로 2~4초 후 ai_summary를 SSE로 방송한다.
+     #    /stream에 연결해둔 채로 실행하면 로그에서 바로 확인 가능.
+     python3 simulate_upload.py --file test.jpg --sound_type IMPACT --audio test.wav
 """
 
 import argparse
@@ -33,7 +38,11 @@ except ImportError:
 ALLOWED_EXT = {".jpg", ".jpeg", ".png"}
 
 
-def upload_one(server_url: str, filepath: str, sound_type: str, confidence: str = "1.0") -> None:
+ALLOWED_AUDIO_EXT = {".wav", ".mp3", ".m4a", ".aac", ".ogg", ".flac"}
+
+
+def upload_one(server_url: str, filepath: str, sound_type: str, confidence: str = "1.0",
+                audio_path: str = None) -> None:
     filename = os.path.basename(filepath)
 
     # 서버가 거부할 파일은 보내기 전에 미리 걸러서 시간 낭비 방지
@@ -41,8 +50,17 @@ def upload_one(server_url: str, filepath: str, sound_type: str, confidence: str 
         print(f"[건너뜀] {filename} — 허용되지 않는 형식 (.jpg/.jpeg/.png만 가능)")
         return
 
-    with open(filepath, "rb") as f:
-        files = {"photo": (filename, f)}
+    if audio_path and os.path.splitext(audio_path)[1].lower() not in ALLOWED_AUDIO_EXT:
+        print(f"[안내] {audio_path} — 허용되지 않는 오디오 형식(허용: {sorted(ALLOWED_AUDIO_EXT)}), 오디오 없이 전송")
+        audio_path = None
+
+    # with 블록 안에서 파일 핸들을 열어둔 채로 requests.post를 호출해야
+    # 멀티파트 스트리밍이 끝까지 유효하다. 오디오가 없으면 photo만 연다.
+    with open(filepath, "rb") as photo_f, \
+         (open(audio_path, "rb") if audio_path else _null_context()) as audio_f:
+        files = {"photo": (filename, photo_f)}
+        if audio_f is not None:
+            files["audio"] = (os.path.basename(audio_path), audio_f)
         data = {"sound_type": sound_type, "confidence": confidence}
         try:
             resp = requests.post(f"{server_url}/upload", files=files, data=data, timeout=10)
@@ -59,11 +77,22 @@ def upload_one(server_url: str, filepath: str, sound_type: str, confidence: str 
     if resp.status_code == 201:
         try:
             result = resp.json()
-            print(f"[성공] {result['time']}  {result['sound_type']}  {result['image']}  (원본: {filename})")
+            audio_note = f"  오디오: {result.get('audio')}" if result.get("audio") else ""
+            print(f"[성공] {result['time']}  {result['sound_type']}  {result['image']}  (원본: {filename}){audio_note}")
         except (ValueError, KeyError):
             print(f"[성공] {filename} 업로드됨 (응답 파싱 실패, 서버 로그 확인)")
     else:
         print(f"[실패] {filename} -> {resp.status_code} {resp.text}")
+
+
+class _null_context:
+    """오디오 미첨부 시 'with open(...) as audio_f' 자리에 None을 넣기 위한 빈 컨텍스트."""
+
+    def __enter__(self):
+        return None
+
+    def __exit__(self, *exc):
+        return False
 
 
 def main():
@@ -74,6 +103,9 @@ def main():
                          help="소음 종류 라벨 (예: KNOCK, DOORBELL, IMPACT, EMERGENCY, NORMAL)")
     parser.add_argument("--confidence", default="1.0",
                          help="분류 신뢰도 0.0~1.0 (기본 1.0, 오디오 AI 값을 흉내낼 때 사용)")
+    parser.add_argument("--audio", default=None,
+                         help="함께 첨부할 오디오 파일 경로 (선택). sound_type이 IMPACT/EMERGENCY일 때만 "
+                              "서버가 AI 상황 분석(ai_summary) 파이프라인을 트리거한다.")
     parser.add_argument("--url", default="http://localhost:5000", help="Flask 서버 주소")
     parser.add_argument("--interval", type=float, default=1.0,
                          help="폴더 전송 시 파일 사이 대기 시간(초), 실제 이벤트처럼 시간차를 주고 싶을 때 사용")
@@ -82,13 +114,20 @@ def main():
     if not args.file and not args.folder:
         parser.error("--file 또는 --folder 중 하나는 반드시 지정해야 합니다")
 
+    if args.audio and not args.file:
+        parser.error("--audio는 --file과 함께만 사용할 수 있습니다 (폴더 전송에는 적용되지 않음)")
+
+    if args.audio and not os.path.isfile(args.audio):
+        print(f"[에러] 오디오 파일이 없습니다: {args.audio}")
+        sys.exit(1)
+
     server_url = args.url.rstrip("/")
 
     if args.file:
         if not os.path.isfile(args.file):
             print(f"[에러] 파일이 없습니다: {args.file}")
             sys.exit(1)
-        upload_one(server_url, args.file, args.sound_type, args.confidence)
+        upload_one(server_url, args.file, args.sound_type, args.confidence, args.audio)
         return
 
     if args.folder:

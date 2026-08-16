@@ -1,0 +1,5 @@
+# API 키 등 비밀값 (.env.example만 커밋, 실제 값은 절대 커밋 금지)
+.env
+
+__pycache__/
+*.pyc

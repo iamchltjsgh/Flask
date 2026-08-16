@@ -29,6 +29,8 @@ from datetime import datetime
 
 from flask import Flask, Response, abort, jsonify, request, send_from_directory
 
+import audio_analysis
+
 try:
     from PIL import Image, ImageStat
     _PIL_OK = True
@@ -43,10 +45,17 @@ app.config["MAX_CONTENT_LENGTH"] = 10 * 1024 * 1024
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 PHOTO_DIR = os.path.join(BASE_DIR, "photos")
+AUDIO_DIR = os.path.join(BASE_DIR, "audio")
 EVENTS_FILE = os.path.join(BASE_DIR, "events.json")
 os.makedirs(PHOTO_DIR, exist_ok=True)
+os.makedirs(AUDIO_DIR, exist_ok=True)
 
 ALLOWED_EXT = {".jpg", ".jpeg", ".png"}
+ALLOWED_AUDIO_EXT = {".wav", ".mp3", ".m4a", ".aac", ".ogg", ".flac"}
+
+# 이 소음 종류일 때만 AI 상황 분석(audio_analysis.analyze_threat_audio)을 트리거한다.
+# KNOCK/DOORBELL/NORMAL 등은 절대 이 파이프라인을 호출하지 않는다 (불필요한 API 호출·비용 방지).
+THREAT_SOUND_TYPES = {"IMPACT", "EMERGENCY"}
 
 # ---------------------------------------------------------------
 # 외시경 영역 크롭 (크롭툴 build v15 확정값)
@@ -137,6 +146,11 @@ def _sse_client_count() -> int:
 def is_allowed(filename: str) -> bool:
     ext = os.path.splitext(filename)[1].lower()
     return ext in ALLOWED_EXT
+
+
+def is_allowed_audio(filename: str) -> bool:
+    ext = os.path.splitext(filename)[1].lower()
+    return ext in ALLOWED_AUDIO_EXT
 
 
 def parse_confidence(raw) -> float:
@@ -421,6 +435,23 @@ def upload_photo():
     saved_name = f"{timestamp}_{unique_suffix}{ext}"
     save_path = os.path.join(PHOTO_DIR, saved_name)
 
+    # 오디오 AI(나유찬) 쪽에서 IMPACT/EMERGENCY로 판단한 이벤트는, 그 직전 10초
+    # 분량의 오디오를 함께 첨부해 보낼 수 있다 (multipart key="audio", 선택 필드).
+    # KNOCK/DOORBELL/NORMAL 등에는 오디오를 붙이지 않아도 된다 — 어차피 이
+    # 파이프라인은 THREAT_SOUND_TYPES가 아니면 호출되지 않는다.
+    audio_file = request.files.get("audio")
+    audio_saved_name = None
+    audio_path = None
+    if audio_file is not None and audio_file.filename:
+        if is_allowed_audio(audio_file.filename):
+            audio_ext = os.path.splitext(audio_file.filename)[1].lower()
+            audio_saved_name = f"{timestamp}_{unique_suffix}{audio_ext}"
+            audio_path = os.path.join(AUDIO_DIR, audio_saved_name)
+            audio_file.save(audio_path)
+        else:
+            print(f"[안내] 허용되지 않는 오디오 형식 수신: '{audio_file.filename}' "
+                  f"(허용: {sorted(ALLOWED_AUDIO_EXT)}) — 오디오 없이 처리")
+
     raw = file.read()
     t_before_save = time.time()
     crop_info = save_photo_cropped(raw, save_path)
@@ -442,12 +473,18 @@ def upload_photo():
     t_after_save = time.time()
 
     event = {
+        # AI 상황 분석(ai_summary/ai_summary_failed) SSE 메시지와 이 이벤트를
+        # 짝짓기 위한 식별자. THREAT_SOUND_TYPES가 아니면 쓰이지 않는다.
+        "event_id": uuid.uuid4().hex,
         "time": now.strftime("%H:%M"),          # 앱 표시용, 예: "11:37"
         "sound_type": sound_type,                # 예: "KNOCK"
         "confidence": confidence,                # 0.0~1.0, 앱 '신뢰도 X%' 표시용
         # 검사 불합격 시 None. 앱은 이 값이 없으면 사진 자리에
         # '사진 확보 실패'를 표시할 것 (알림·소리 종류는 그대로 유효하다).
         "image": photo_name,
+        # 오디오 미첨부 시 None. THREAT_SOUND_TYPES 이벤트라도 오디오가
+        # 없으면 AI 상황 분석은 건너뛴다(분석할 대상이 없으므로).
+        "audio": audio_saved_name,
         "timestamp": now.isoformat(),
         "cropped": crop_info["cropped"],         # 외시경 영역 크롭 적용 여부
         "blank": crop_info.get("blank", False),  # 빈 프레임(전체 백색) 의심
@@ -500,6 +537,21 @@ def upload_photo():
             crop_msg += " → 사진 제공 차단(photos_rejected/로 격리)"
         print(f"[UPLOAD] {event['time']} {event['sound_type']} {saved_name} "
               f"{crop_msg} (SSE {_sse_client_count()}명에 푸시)")
+
+        # [AI 상황 분석] THREAT_SOUND_TYPES(IMPACT/EMERGENCY)이고 오디오가
+        # 첨부된 경우에만 트리거한다. 응답은 이미 클라이언트로 나간 뒤이므로
+        # (call_on_close) 여기서 스레드를 새로 띄워도 /upload 응답 지연은 없다.
+        # 스레드 자체는 daemon=True라 여기서 join하지 않는다(블로킹 금지).
+        if sound_type in THREAT_SOUND_TYPES:
+            if audio_path:
+                threading.Thread(
+                    target=audio_analysis.analyze_threat_audio,
+                    args=(event["event_id"], audio_path),
+                    daemon=True,
+                ).start()
+            else:
+                print(f"[AI분석] {event['event_id']} {sound_type} 이벤트지만 "
+                      f"오디오가 첨부되지 않아 분석을 건너뜁니다")
 
     return response, 201
 
